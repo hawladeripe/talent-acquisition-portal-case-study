@@ -1,9 +1,11 @@
 # Talent Acquisition Portal: a case study
 
-**Client:** a 24/7 short-term rental management company (name withheld)
-**Type:** In-house recruitment portal, live in production
-**Built:** October 2026, version 1.0 to 2.6 in 8 days
-**Status:** In use for hiring
+| | |
+| --- | --- |
+| **Client** | A 24/7 short-term rental management company (name withheld) |
+| **Type** | In-house recruitment portal, live in production |
+| **Built** | October 2026: version 1.0 to 2.6 in 8 days |
+| **Status** | In use for hiring |
 
 This repository describes how we designed and built the company's own recruitment portal. It covers the hiring problem, the product, the architecture, the main decisions and what we learned. **The source code is private and is not included.** The client is not named. Every screenshot comes from a demo copy branded "Demo Rentals" and filled with made-up people and data.
 
